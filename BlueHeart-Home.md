@@ -1,0 +1,3 @@
+Synopsis:
+Tales of a grandfather named Joshua during the Second World War. The story occur when the German army defeated the French army and invaded France in 1940. Joshua was a boy back then with the  age of 15, and his brother who was 18. Their father was killed by the Germans so the older brother decided to join the resistance in France, but unknowing his little brother followed him. In the end the younger brother was used to gather Intel on the German army and was to report back to the Resistance HQ. But after a few mission the younger brother found out that the Resistance HQ was pillaged. And found out that his older brother was lying down inside the bathroom bleeding. 
+		
